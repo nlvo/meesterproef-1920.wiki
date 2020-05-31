@@ -21,4 +21,6 @@ Daarnaast als het gaat om kleuren voor zorgzaam kom je bij kleuren zoals roze en
 Uiteindelijk heb ik gekozen voor de kleur teal (blauw/groen) als hoofdkleur en als accent heb ik gekozen voor een wat zachte roodroze kleur. Blauw staat dus voor het vertrouwen en de groene tint staat voor gezondheid/welzijn en roodroze voor het zorgzame gedeelte van de applicatie.
 
 ## 🎨 Styleguide
+Nadat ik de kleuren voor de applicatie had gekozen ben ik begonnen met een simpele opzet van een styleguide in Figma. Dit is dan ook het begin van de design system, zodat het ontwerp consistent blijft en het makkelijker is om samen te werken.
+ 
 https://www.figma.com/file/svq0SKHUu0AqX2cO7k2xmT/medi?node-id=1%3A817
