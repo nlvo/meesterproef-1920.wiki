@@ -38,3 +38,5 @@ Uiteindelijk heb ik gekozen voor de kleur teal (blauw/groen) als hoofdkleur en a
 Nadat ik de kleuren voor de applicatie had gekozen ben ik begonnen met een simpele opzet van een styleguide in Figma. Dit is dan ook het begin van de design system, zodat het ontwerp consistent blijft en het makkelijker is om samen te werken.
 
 [figma styleguide](https://www.figma.com/file/svq0SKHUu0AqX2cO7k2xmT/medi?node-id=1%3A817)
+
+## ✏️ Schetsen
