@@ -1,4 +1,4 @@
-## Ontwerpfase
+## 🕵️‍♀️ Onderzoeksfase
 ### 🧠 Brainstormen
 ### ✏️  Schetsen
 ### 🖼 Ontwerp
