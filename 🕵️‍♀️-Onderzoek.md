@@ -29,6 +29,7 @@ Om het gevoel over te brengen heb ik een klein onderzoek gedaan naar wat bepaald
 
 ![Kleuren voor brand](https://wp-en.oberlo.com/wp-content/uploads/2019/05/Brand-color-psychology.png)
 [https://www.oberlo.com/blog/color-psychology-color-meanings](https://www.oberlo.com/blog/color-psychology-color-meanings)
+[https://venngage.com/blog/brand-colors/](https://venngage.com/blog/brand-colors/)
 
 Uit de artikelen die ik gelezen heb komt blauw het meest naar voren als betrouwbaar. En groen komt vaak terug als het gaat om gezondheid. Dit heb ik dan gebruik als leidraad voor het kiezen van het kleurenpalet.
 
