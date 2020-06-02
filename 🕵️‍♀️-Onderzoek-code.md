@@ -2,8 +2,15 @@ Om het gemakkelijk voor de gebruiker te maken om informatie te vinden van hun me
 
 We hebben er gekozen om de meeste recente gescande data te bewaren. Alleen de manier waarop was nog onduidelijk. Wat we wel wisten was dat we gebruikers niet willen verplichten om in te loggen, dus verviel de optie voor de database weg. Dan blijven local storage en cookies over. Om achter te halen wat voor ons de beste optie was heb ik onderzocht wat het verschil precies is en voor wat voor doeleinden ze worden gebruikt. Om een keuze te kunnen maken.
 
+* later tijdstip kunnen bekijken
+* server side
+
 ## Wat is het verschil tussen local storage en cookies
 
-Volgens het artikel van [Anum Siddiqui](https://medium.com/datadriveninvestor/cookies-vs-local-storage-2f3732c7d977#:~:text=Cookies%20and%20local%20storage%20serve,you%20more%20to%20work%20with.) zit het verschil voornamelijk in de manier waarop je het wilt gebruiken. Ze hebben namelijk andere doeleinden, local storage wordt client side gelezen en cookies daarentegen wordt voornamelijk serverside gelezen.
+Volgens het artikel van [Anum Siddiqui](https://medium.com/datadriveninvestor/cookies-vs-local-storage-2f3732c7d977#:~:text=Cookies%20and%20local%20storage%20serve,you%20more%20to%20work%20with.) zit het verschil voornamelijk in de manier waarop je het wilt gebruiken. Ze hebben namelijk andere doeleinden, local storage wordt client side gelezen en cookies daarentegen worden voornamelijk server side gelezen.
 
-https://paulund.co.uk/local-storage-vs-session-storage-vs-cookie-storage
+## Wat is het verschil tussen local storage en cookies _en sessions_
+Op [Paulund](https://paulund.co.uk/local-storage-vs-session-storage-vs-cookie-storage) is een mooi overzicht te zien wat de verschillen zijn tussen de local storage en cookies en sessions. Ook uit dit artikel is het al gauw duidelijk dat er twee groepen zijn, client side of server side. Sessions behoren tot de client side groep.
+
+In eerste instantie was de keuze tussen local storage en cookies, maar tijdens het onderzoeken kwam dus sessions erbij. Local storage viel al gauw af, we renderen op dit moment de pagina's server side. Dit geld ook voor sessions, maar ook omdat als de gebruiker de browser afsluit de data niet meer bestaat. We willen dat de data beschikbaar blijft ook al sluiten ze de browser af, zodat als ze later de applicatie bezoeken toch nog de geschiedenis kunnen in zien.
+
