@@ -15,7 +15,7 @@ Medicijngebruikers
 ## 📈 Design Challenge
 Hoe kunnen wij met behulp van een applicatie gebruikers helpen om op een gemakkelijke manier informatie te verkrijgen over hun medicijn?
 
-## Planning
+## 🚧 Sprint Planning
 |             |   maandag   |   dinsdag   |   woensdag    |   donderdag   |   vrijdag   |
 | ----------  | ----------  |  -----------  | ------------  | ----------- | ----------- |
 | sprint 0 `week 21`  | `9:30` <br> meeting kickoff case & vragen |  `9:30` <br> Debriefing opsturen <br> Post afbeelding renderen <br> Mockup scan functionaliteit | API data binnenhalen <br> en werken aan de zoekfunctie |   |   |
