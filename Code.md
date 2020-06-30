@@ -6,6 +6,39 @@ Uiteindelijk is er gekozen voor sessions, omdat het vrij gevoelige data is waar 
 
 Daarnaast hebben we ook gekeken naar foto’s hier werd al gauw duidelijk dat memory storage de beste keuze was voor wat wij willen bereiken. Alleen liepen we tegen het probleem aan dat node-tesseract-ocr geen base64 string kon lezen. Tesseract.js kon dat wel en met wat extra tijd zouden we hier meer in kunnen verdiepen.
 
+## Code
+### upload
+Hieronder is een voorbeeld van een stukje code waar ik mee bezig was. Uiteindelijk is dit niet doorgevoerd i.v.m tijd.
+
+```jsx
+const storage = multer.memoryStorage()
+const upload = multer({ storage: storage }).single('medicineImage')
+
+function scan(req,res) {
+	const image = "data:image/jpeg;base64," + req.file.buffer.toString('base64');
+	const result = await imageToText(image)        
+  const medicines = await api.getMedicine(result)
+	
+	if(medicines) {
+		// add new medicine id to history
+	  if (req.session.medicineScans) {
+			req.session.medicineScans.push(medicines[0].id);
+	  } else {
+			req.session.medicineScans = [];
+		}
+
+		res.render('pages/upload', { medicines, image: req.files[0].buffer});
+	} else {
+		res.render('pages/upload');
+	}
+}
+// https://stackoverflow.com/questions/60450170/converting-objects-of-buffer-to-an-image
+```
+
+```html
+<img src="<%= image %>" alt="" class="show-image">
+```
+
 <details><summary>🔐 Privacy onderzoek </summary>
 
 Naar aanleiding van de discussie over privacy aan het eind van het vorige blok met real time web. Was dit project het perfecte project waar ik dit kan toepassen. Alhoewel ik zelf niet zo heel veel heb met privacy, wil ik mij hier wel meer in verdiepen, zeker als het gaat om gevoelige data waar wij mee te maken krijgen.
