@@ -65,6 +65,9 @@ Voordat we begonnen waren met het uitwerken van de schermen, hebben we eerst wat
 
 ![sketch-meddy](https://user-images.githubusercontent.com/8554238/86162648-72042800-bb0f-11ea-9520-70ede3677e39.png)
 
+Dit hebben we ook omgezet naar een simpele mockup, om de opdrachtgever een idee te geven hoe het eruit komt te zien. We hebben gekozen om nog geen kleuren toe te voegen, omdat we in eerste instantie de focus op functionaliteit hadden gelegd en pas rond de tweede/derde week meer gingen focussen op de design.
+<hr>
+
 </details>
 
 Tijdens het ontwerpen kwamen we al gauw achter dat deze versie vrijwel afhankelijk zal zijn van Javascript. En hebben we ook gekeken naar het uploaden van een afbeelding en dit op de server af te vangen.
