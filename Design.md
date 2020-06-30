@@ -50,15 +50,22 @@ Nadat ik de kleuren voor de applicatie had gekozen ben ik begonnen met een simpe
 
 [figma styleguide](https://www.figma.com/file/svq0SKHUu0AqX2cO7k2xmT/medi?node-id=1%3A817)
 
-## ✏️ Schetsen
-
 </details>
 
 ## Ontwerpen
-**Live scanning**
+### Live scanning
 Een van onze eerste ideeën was om een live scanner te maken. Waar het gemakkelijker voor de gebruiker is om te zien of hetgeen dat ze voor de camera houden ook gelezen kan worden. Er is dus vrijwel meteen feedback voor gebruikers. Hier hebben wij ook een paar schermen voor ontworpen, dit is een eerste versie.
 
 ![live-scan](https://user-images.githubusercontent.com/8554238/86161094-09b44700-bb0d-11ea-862d-e850ce7de828.png)
+
+<details><summary> BTS schetsen </summary>
+
+### ✏️ Schetsen
+Voordat we begonnen waren met het uitwerken van de schermen, hebben we eerst wat ideeën geschetst om een idee te krijgen wat we gingen maken.
+
+![sketch-meddy](https://user-images.githubusercontent.com/8554238/86162648-72042800-bb0f-11ea-9520-70ede3677e39.png)
+
+</details>
 
 Tijdens het ontwerpen kwamen we al gauw achter dat deze versie vrijwel afhankelijk zal zijn van Javascript. En hebben we ook gekeken naar het uploaden van een afbeelding en dit op de server af te vangen.
 
@@ -66,7 +73,10 @@ Hiervoor hebben we een aantal schermen ontworpen. Het idee is dat de gebruiker e
 
 Aan de hand van de feedbackgesprekken hebben we er ook gekozen om het in 2 stappen op te breken. Waardoor de gebruiker eerst een foto kiest en vervolgens de optie krijgt om de foto te scannen.
 
+### Upload
 ![https://camo.githubusercontent.com/3e3e596a7ab726c3d3f050008e8037cb021cc1fa/68747470733a2f2f696d6775722e636f6d2f643062623551752e706e67](https://camo.githubusercontent.com/3e3e596a7ab726c3d3f050008e8037cb021cc1fa/68747470733a2f2f696d6775722e636f6d2f643062623551752e706e67)
+
+<details><summary>💭 Uitleg per scherm</summary>
 
 ### Scherm 1 - Home
 De primaire actie bevindt zich op het bovenste gedeelte van de applicatie. Daarom hebben we gekozen om twee derde van het scherm hiervoor te gebruiken. En een derde is voor het bijhouden van recent gescande medicijnen, zodat de gebruiker dit later weer opnieuw kan bekijken. Voor de hoofdfunctionaliteit hebben we gekozen voor een contrasterende kleur, zodat het wat meer opvalt en de gebruikers aandacht trekt. Ook hebben we zoveel mogelijk rekening gehouden met de hoeveelheid kleurcontrast.
@@ -88,3 +98,5 @@ _Scenario 1: De foto is niet duidelijk en er kan geen tekst worden gevonden._
 _Scenario 2: De foto is duidelijk, maar de medicijn kan niet gevonden worden._
 
 Bij beide scenario's willen we de gebruiker zo snel mogelijk feedback geven. In de eerste scenario willen we gebruikers meteen laten weten er is geen tekst gevonden, zodat ze niet onnodig moeten wachten tot er een medicijn wordt gezocht.
+
+</details>
