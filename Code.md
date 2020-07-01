@@ -321,3 +321,7 @@ links.forEach(link => {
 	<p><span>Registratie nummer</span><%= medicine.registrationNumber %></p>
 </article>
 ```
+
+<hr>
+
+Volgende [♻️ Prototype iteraties](https://github.com/nlvo/meesterproef-1920/wiki/Prototype)<br>
