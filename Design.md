@@ -103,3 +103,7 @@ _Scenario 2: De foto is duidelijk, maar de medicijn kan niet gevonden worden._
 Bij beide scenario's willen we de gebruiker zo snel mogelijk feedback geven. In de eerste scenario willen we gebruikers meteen laten weten er is geen tekst gevonden, zodat ze niet onnodig moeten wachten tot er een medicijn wordt gezocht.
 
 </details>
+
+<hr>
+
+Volgende [👩‍💻 Code](https://github.com/nlvo/meesterproef-1920/wiki/Code)<br>
