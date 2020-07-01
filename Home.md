@@ -1,3 +1,5 @@
+Meddy is een applicatie waarmee je meer informatie kunt verkrijgen over je medicijn met behulp van Optical Character Recognition (OCR).
+
 ![meddy-mockup](https://user-images.githubusercontent.com/8554238/86056592-feeea900-ba5d-11ea-82c0-fd1e389e0418.png)
 
 ## 🗂 Case
