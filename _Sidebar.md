@@ -4,4 +4,4 @@
 [👩‍💻 Code](https://github.com/nlvo/meesterproef-1920/wiki/Code)<br>
 [♻️ Prototype iteraties](https://github.com/nlvo/meesterproef-1920/wiki/Prototype)<br>
 [🚧 Logboek](https://github.com/nlvo/meesterproef-1920/wiki/Logboek)<br>
-[💭 Reflectie](https://github.com/nlvo/meesterproef-1920/wiki/Reflectie)<br>
+[🤔 Reflectie](https://github.com/nlvo/meesterproef-1920/wiki/Reflectie)<br>
