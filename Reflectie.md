@@ -28,4 +28,4 @@ Na 5 à 6 maanden de minor Web Development gevolgd te hebben kan ik met zekerhei
 
 <hr>
 
-[🎯 Rubric-Criteria](https://github.com/nlvo/meesterproef-1920/wiki/Rubric-Criteria)<br>
+Volgende [🎯 Rubric-Criteria](https://github.com/nlvo/meesterproef-1920/wiki/Rubric-Criteria)<br>
