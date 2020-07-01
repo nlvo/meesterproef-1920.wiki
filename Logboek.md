@@ -119,4 +119,4 @@ Aanpassen/werken aan de design rationale
 
 <hr>
 
-[🤔 Reflectie](https://github.com/nlvo/meesterproef-1920/wiki/Reflectie)<br>
+Volgende [🤔 Reflectie](https://github.com/nlvo/meesterproef-1920/wiki/Reflectie)<br>
