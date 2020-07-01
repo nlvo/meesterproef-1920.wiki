@@ -43,3 +43,7 @@ Tijdens het project zijn er meerdere versies gemaakt. Er is dus veel geïtereerd
 <p>🚀 Final</p>
 
 ![meddy-final](https://user-images.githubusercontent.com/8554238/86281400-c1b12500-bbdd-11ea-8b69-75773edbc8a6.gif)
+
+<hr>
+
+Volgende [🚧 Logboek](https://github.com/nlvo/meesterproef-1920/wiki/Logboek)<br>
