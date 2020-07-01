@@ -27,4 +27,5 @@ Hoe kunnen wij met behulp van een applicatie gebruikers helpen om op een gemakke
 | sprint 3 `week 24`  |   |   |   | 🚀 __Demo Final__  |   |
 
 <hr>
-[Design](https://github.com/nlvo/meesterproef-1920/wiki/Design)
+
+Volgende [🎨 Design](https://github.com/nlvo/meesterproef-1920/wiki/Design)<br>
