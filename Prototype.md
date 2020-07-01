@@ -22,7 +22,8 @@ Tijdens het project zijn er meerdere versies gemaakt. Er is dus veel geïtereerd
 <img width="50%" style="margin-bottom:1em" alt="8-meddy-detail-v2" src="https://user-images.githubusercontent.com/8554238/86276790-d7bae780-bbd5-11ea-8e7e-e794b236b3d4.png">
 
 ## Versie 3
-Vanuit de voorkant is er vrijwel geen veranderingen te zien, maar aan de achterkant hebben we functionaliteiten verbeterd. Zoals de error handling en de medicijngeschiedenis.
+<p>Vanuit de voorkant is er vrijwel geen veranderingen te zien, maar aan de achterkant hebben we functionaliteiten verbeterd. Zoals de error handling en de medicijngeschiedenis.</p>
+
 <img width="50%" alt="geen-resultaat" src="https://user-images.githubusercontent.com/8554238/86279002-962c3b80-bbd9-11ea-9a17-d3a917408f77.png">
 <img width="50%" alt="Screenshot 2020-07-01 at 20 30 08" src="https://user-images.githubusercontent.com/8554238/86279059-b3610a00-bbd9-11ea-9d50-5417a99c0f4b.png">
 
@@ -39,5 +40,6 @@ Vanuit de voorkant is er vrijwel geen veranderingen te zien, maar aan de achterk
 <img width="25%" alt="8-meddy-search-result-mobile" src="https://user-images.githubusercontent.com/8554238/86279545-79443800-bbda-11ea-9e79-8fec7b0af3c9.png">
 <img width="25%" alt="9-meddy-detail-mobile" src="https://user-images.githubusercontent.com/8554238/86279555-7c3f2880-bbda-11ea-951f-d86390f2169b.png">
 
-🚀 Final
+<p>🚀 Final</p>
+
 ![meddy-final](https://user-images.githubusercontent.com/8554238/86281400-c1b12500-bbdd-11ea-8b69-75773edbc8a6.gif)
