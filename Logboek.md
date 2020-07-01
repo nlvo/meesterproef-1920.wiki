@@ -116,3 +116,7 @@ Aanpassen/werken aan de design rationale
 
 ### 19 june 2020
 🎤 Presentatie
+
+<hr>
+
+[🤔 Reflectie](https://github.com/nlvo/meesterproef-1920/wiki/Reflectie)<br>
